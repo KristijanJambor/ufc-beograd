@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Rezime borbi - UFC Beograd</title>
+
+		<link href="https://fonts.googleapis.com/css?family=Manrope:400,700" rel="stylesheet" type="text/css" />
+
+		<style type="text/css">
+		*{
+			margin: 0px;
+			padding: 0px;
+		}
+		a{
+			text-decoration: none;
+		}
+		ul{
+			list-style-type: none;
+		}
+		img{
+			border: 0px;
+		}
+		body{
+			font-family: "Manrope", Arial, sans-serif;
+			color: #333333;
+			background: #000000;
+			min-width: 1000px;
+		}
+		.centriranje{
+			width: 1000px;
+			margin: 0px auto;
+		}
+		.cleaner{
+			clear: both;
+		}
+
+		#zaglavlje{
+			background: #000000;
+			border-bottom: 4px solid #d20a0a;
+			padding: 20px 0px;
+		}
+		#pocetna{
+			float: left;
+			width: 80px;
+		}
+		#pocetna a{
+			color: #ffffff;
+			font-size: 36px;
+			line-height: 40px;
+		}
+		#pocetna img {
+            width: 28px;
+            height: 28px;
+            filter: invert(1);
+        }
+		#meni img{
+			width: 28px;
+			height: 28px;
+			vertical-align: middle;
+			filter: invert(1);
+		}
+		#naslov{
+			float: left;
+			width: 840px;
+			text-align: center;
+		}
+		#naslov h1{
+			color: #ffffff;
+			font-size: 26px;
+			line-height: 40px;
+			text-transform: uppercase;
+			letter-spacing: 2px;
+		}
+		#meni{
+			float: right;
+			width: 80px;
+			text-align: right;
+		}
+		#meni li{
+			position: relative;
+		}
+		#meni span{
+			display: block;
+			color: #ffffff;
+			font-size: 32px;
+			line-height: 40px;
+			cursor: pointer;
+		}
+		#meni ul ul{
+			display: none;
+			position: absolute;
+			top: 40px;
+			right: 0px;
+			width: 200px;
+			background: #000000;
+			border: 1px solid #d20a0a;
+			z-index: 10;
+		}
+		#meni li:hover ul{
+			display: block;
+		}
+		#meni ul ul a{
+			display: block;
+			padding: 12px 20px;
+			color: #ffffff;
+			text-align: left;
+		}
+		#meni ul ul a:hover{
+			background: #d20a0a;
+		}
+		#zaglavlje a:hover{
+			color: #ff4444;
+		}
+		#meni ul ul a:hover{
+			color: #ffffff;
+		}
+
+		#footer{
+			background: #000000;
+			border-top: 4px solid #d20a0a;
+			color: #bbbbbb;
+			text-align: center;
+			font-size: 14px;
+			padding: 25px 0px;
+		}
+		#footer p{
+			margin: 4px 0px;
+		}
+
+		#borbe{
+			background: #eeeeee;
+			padding: 40px 0px;
+		}
+		#napomena{
+			text-align: center;
+			margin-bottom: 30px;
+		}
+		.borba{
+			width: 900px;
+			margin: 0px auto 40px auto;
+			background: #ffffff;
+			border-top: 5px solid #d20a0a;
+			padding: 20px 0px;
+		}
+		.G-slika-levo, .G-slika-desno{
+			width: 200px;
+			height: 400px;
+			line-height: 400px;
+			overflow: hidden;
+			text-align: center;
+			background: #dddddd;
+			font-size: 13px;
+		}
+		.G-slika-levo{
+			float: left;
+			margin-left: 20px;
+		}
+		.G-slika-desno{
+			float: right;
+			margin-right: 20px;
+		}
+		.G-slika-levo img, .G-slika-desno img{
+			max-width: 260px;
+			max-height: 350px;
+			vertical-align: middle;
+		}
+		.slika-levo, .slika-desno{
+			width: 100px;
+			height: 100px;
+			line-height: 100px;
+			overflow: hidden;
+			text-align: center;
+			background: #dddddd;
+			font-size: 13px;
+		}
+		.slika-levo{
+			float: left;
+			margin-left: 95px;
+			margin-top: 90px;
+		}
+		.slika-desno{
+			float: right;
+			margin-right: 100px;
+			margin-top: 90px;
+		}
+		.slika-levo img, .slika-desno img{
+			max-width: 150px;
+			max-height: 100px;
+			vertical-align: middle;
+		}
+		.G-podaci{
+			float: left;
+			width: 420px;
+			margin-left: 20px;
+			text-align: center;
+		}
+		.G-podaci h3{
+			color: #d20a0a;
+			font-size: 14px;
+			text-transform: uppercase;
+			margin-bottom: 15px;
+		}
+		.podaci{
+			float: left;
+			width: 400px;
+			margin-right: 30px;
+			margin-left: 65px;
+			text-align: center;
+		}
+		.podaci h3{
+			color: #d20a0a;
+			font-size: 14px;
+			text-transform: uppercase;
+			margin-bottom: 15px;
+		}
+		.pobednik{
+			font-size: 24px;
+			font-weight: bold;
+		}
+		.porazeni{
+			font-size: 24px;
+			color: #888888;
+		}
+		.skor{
+			font-size: 14px;
+			margin-bottom: 8px;
+		}
+		.protiv{
+			color: #d20a0a;
+			font-weight: bold;
+			margin-bottom: 8px;
+		}
+		.ishod{
+			margin-top: 12px;
+			padding-top: 12px;
+			border-top: 1px solid #cccccc;
+			font-size: 14px;
+			line-height: 22px;
+		}
+		.rezime{
+			width: 860px;
+			margin: 20px auto 0px auto;
+			line-height: 26px;
+			text-align: center;
+		}
+		</style>
+	</head>
+	<body>
+		<div id="zaglavlje">
+			<div class="centriranje">
+				<div id="pocetna">
+					<a href="index.html" title="Početna"><img src="assets/img/ikone/home.png" alt="Početna" /></a>
+				</div>
+				<div id="naslov">
+					<h1>Rezime borbi</h1>
+				</div>
+				<div id="meni">
+					<ul>
+						<li><span><img src="assets/img/ikone/menu.png" alt="Meni" /></span>
+							<ul>
+							<li><a href="index.html">Početna</a></li>
+							<li><a href="rezime_borbi.html">Rezime borbi</a></li>
+							<li><a href="galerija.html">Galerija</a></li>
+							<li><a href="autor.html">Autor</a></li>
+							</ul>
+						</li>
+					</ul>
+				</div>
+				<div class="cleaner"></div>
+			</div>
+		</div>
+
+		<div id="borbe">
+			<div class="centriranje">
+				<p id="napomena">Skor (pobede-porazi-nerešeno) prikazan je onakav kakav je bio <strong>pre borbe</strong>. NC znači borba bez odluke. Pobednik je levo.</p>
+
+				<div class="borba">
+					<div class="G-slika-levo">
+						<img src="assets/img/borci/medicborac.jpg" alt="Uroš Medić" />
+					</div>
+					<div class="G-podaci">
+						<h3>Velter kategorija (glavna borba)</h3>
+						<p class="pobednik">Uroš Medić</p>
+						<p class="skor">Skor pre borbe: 13-3</p>
+						<p class="protiv">protiv</p>
+						<p class="porazeni">Daniel Rodriguez</p>
+						<p class="skor">Skor pre borbe: 20-5</p>
+						<p class="ishod"><strong>Pobednik: Uroš Medić</strong><br />Tehnički nokaut (udarci)<br />Runda 1, vreme 0:30</p>
+					</div>
+					<div class="G-slika-desno">
+						<img src="assets/img/borci/rodriguezborac.jpg" alt="Daniel Rodriguez" />
+					</div>
+					<div class="cleaner"></div>
+					<p class="rezime">Rodriguez je niskim udarcem nogom oborio Medića na koleno, ali je Medić brzo ustao, pogodio ga levom rukom i dovršio posao udarcima. Cela borba trajala je pola minuta.</p>
+				</div>
+
+				<div class="borba">
+					<div class="slika-levo">
+						<img src="assets/img/borci/sterlinborac.jpg" alt="Navajo Stirling" />
+					</div>
+					<div class="podaci">
+						<h3>Poluteška kategorija</h3>
+						<p class="pobednik">Navajo Stirling</p>
+						<p class="skor">Skor pre borbe: 10-0</p>
+						<p class="protiv">protiv</p>
+						<p class="porazeni">Jan Błachowicz</p>
+						<p class="skor">Skor pre borbe: 29-11-2</p>
+						<p class="ishod"><strong>Pobednik: Navajo Stirling</strong><br />Tehnički nokaut (udarci i laktovi)<br />Runda 1, vreme 2:56</p>
+					</div>
+					<div class="slika-desno">
+						<img src="assets/img/borci/blahovicborac.jpg" alt="Jan Błachowicz" />
+					</div>
+					<div class="cleaner"></div>
+					<p class="rezime">Bivši šampion Błachowicz prvo je direktom poslao Stirlinga na koleno. Stirling se oporavio, oborio ga desnicom i završio borbu udarcima na parteru.</p>
+				</div>
+
+				<div class="borba">
+					<div class="slika-levo">
+						<img src="assets/img/borci/rakicborac.jpg" alt="Aleksandar Rakić" />
+					</div>
+					<div class="podaci">
+						<h3>Teška kategorija</h3>
+						<p class="pobednik">Aleksandar Rakić</p>
+						<p class="skor">Skor pre borbe: 14-6</p>
+						<p class="protiv">protiv</p>
+						<p class="porazeni">Marcin Tybura</p>
+						<p class="skor">Skor pre borbe: 27-11</p>
+						<p class="ishod"><strong>Pobednik: Aleksandar Rakić</strong><br />Jednoglasna odluka sudija (30-27, 30-27, 30-27)<br />Runda 3, vreme 5:00</p>
+					</div>
+					<div class="slika-desno">
+						<img src="assets/img/borci/tyburaborac.jpg" alt="Marcin Tybura" />
+					</div>
+					<div class="cleaner"></div>
+					<p class="rezime">U debiju u teškoj kategoriji Rakić je bio precizniji i aktivniji na startu. Tybura se vratio u drugoj i trećoj rundi, ali su sve tri sudije borbu dodelile Rakiću.</p>
+				</div>
+
+				<div class="borba">
+					<div class="slika-levo">
+						<img src="assets/img/borci/valentinborac.jpeg" alt="Robert Valentin" />
+					</div>
+					<div class="podaci">
+						<h3>Srednja kategorija</h3>
+						<p class="pobednik">Robert Valentin</p>
+						<p class="skor">Skor pre borbe: 11-6, 1 NC</p>
+						<p class="protiv">protiv</p>
+						<p class="porazeni">Duško Todorović</p>
+						<p class="skor">Skor pre borbe: 13-6</p>
+						<p class="ishod"><strong>Pobednik: Robert Valentin</strong><br />Predaja (giljotina)<br />Runda 1, vreme 4:14</p>
+					</div>
+					<div class="slika-desno">
+						<img src="assets/img/borci/todorovicborac.jpg" alt="Duško Todorović" />
+					</div>
+					<div class="cleaner"></div>
+					<p class="rezime">Borba je protekla uz mnogo rvanja i promena pozicija. Kada je Todorović ostavio vrat nezaštićen, Valentin je zahvatio giljotinu i naterao ga na predaju.</p>
+				</div>
+
+				<div class="borba">
+					<div class="slika-levo">
+						<img src="assets/img/borci/urbinaborac.jpg" alt="Gilbert Urbina" />
+					</div>
+					<div class="podaci">
+						<h3>Srednja kategorija</h3>
+						<p class="pobednik">Gilbert Urbina</p>
+						<p class="skor">Skor pre borbe: 7-4</p>
+						<p class="protiv">protiv</p>
+						<p class="porazeni">Vlasto Čepo</p>
+						<p class="skor">Skor pre borbe: 14-3</p>
+						<p class="ishod"><strong>Pobednik: Gilbert Urbina</strong><br />Tehnički nokaut (udarci)<br />Runda 1, vreme 1:01</p>
+					</div>
+					<div class="slika-desno">
+						<img src="assets/img/borci/cepoborac.jpg" alt="Vlasto Čepo" />
+					</div>
+					<div class="cleaner"></div>
+					<p class="rezime">Čepo je krenuo agresivno i pogodio nekoliko puta. U jednom naletu Urbina ga je oborio direktom i serijom udaraca naterao sudiju da prekine borbu.</p>
+				</div>
+
+				<div class="borba">
+					<div class="slika-levo">
+						<img src="assets/img/borci/gugnogborac.jpeg" alt="Noah Gugnon" />
+					</div>
+					<div class="podaci">
+						<h3>Laka kategorija</h3>
+						<p class="pobednik">Noah Gugnon</p>
+						<p class="skor">Skor pre borbe: 9-2</p>
+						<p class="protiv">protiv</p>
+						<p class="porazeni">Miloš Janičić</p>
+						<p class="skor">Skor pre borbe: 19-3</p>
+						<p class="ishod"><strong>Pobednik: Noah Gugnon</strong><br />Predaja (gušenje s leđa)<br />Runda 1, vreme 1:21</p>
+					</div>
+					<div class="slika-desno">
+						<img src="assets/img/borci/janicicborac.jpg" alt="Miloš Janičić" />
+					</div>
+					<div class="cleaner"></div>
+					<p class="rezime">Gugnon je već prvim jakim udarcem po nozi uzdrmao Janičića. Zatim ga je oborio, prešao na leđa i završio borbu gušenjem.</p>
+				</div>
+
+				<div class="borba">
+					<div class="slika-levo">
+						<img src="assets/img/borci/musayevborac.jpg" alt="Tofiq Musayev" />
+					</div>
+					<div class="podaci">
+						<h3>Laka kategorija</h3>
+						<p class="pobednik">Tofiq Musayev</p>
+						<p class="skor">Skor pre borbe: 23-6</p>
+						<p class="protiv">protiv</p>
+						<p class="porazeni">Ľudovít Klein</p>
+						<p class="skor">Skor pre borbe: 24-5-1</p>
+						<p class="ishod"><strong>Pobednik: Tofiq Musayev</strong><br />Tehnički nokaut (udarci)<br />Runda 2, vreme 4:07</p>
+					</div>
+					<div class="slika-desno">
+						<img src="assets/img/borci/kleinborac.jpg" alt="Ľudovít Klein" />
+					</div>
+					<div class="cleaner"></div>
+					<p class="rezime">Musayev je kontrolisao prvu rundu, a u drugoj pojačao pritisak. Pri kraju runde kombinacijom je oborio Kleina i dovršio ga na parteru.</p>
+				</div>
+
+				<div class="borba">
+					<div class="slika-levo">
+						<img src="assets/img/borci/oliveiraborac.jpg" alt="Michael Oliveira" />
+					</div>
+					<div class="podaci">
+						<h3>Velter kategorija</h3>
+						<p class="pobednik">Michael Oliveira</p>
+						<p class="skor">Skor pre borbe: 9-0</p>
+						<p class="protiv">protiv</p>
+						<p class="porazeni">Oban Elliott</p>
+						<p class="skor">Skor pre borbe: 12-4</p>
+						<p class="ishod"><strong>Pobednik: Michael Oliveira</strong><br />Nokaut (udarci)<br />Runda 1, vreme 1:49</p>
+					</div>
+					<div class="slika-desno">
+						<img src="assets/img/borci/elliotborac.jpg" alt="Oban Elliott" />
+					</div>
+					<div class="cleaner"></div>
+					<p class="rezime">Debitant Oliveira oborio je Elliotta desnicom, odbranio pokušaje rušenja, ponovo ga pogodio kombinacijom i ostao neporažen.</p>
+				</div>
+
+				<div class="borba">
+					<div class="slika-levo">
+						<img src="assets/img/borci/nikolicborac.jpg" alt="Borislav Nikolić" />
+					</div>
+					<div class="podaci">
+						<h3>Bantam kategorija</h3>
+						<p class="pobednik">Borislav Nikolić</p>
+						<p class="skor">Skor pre borbe: 16-2</p>
+						<p class="protiv">protiv</p>
+						<p class="porazeni">Mark Vologdin</p>
+						<p class="skor">Skor pre borbe: 12-4-2</p>
+						<p class="ishod"><strong>Pobednik: Borislav Nikolić</strong><br />Jednoglasna odluka sudija (29-27, 29-27, 29-27)<br />Runda 3, vreme 5:00</p>
+					</div>
+					<div class="slika-desno">
+						<img src="assets/img/borci/vologdinborac.jpg" alt="Mark Vologdin" />
+					</div>
+					<div class="cleaner"></div>
+					<p class="rezime">Vologdin je bolje počeo i pogađao kolenima iz klinča. Nikolić je vremenom pronašao distancu, dominirao u trećoj rundi i slavio u debiju.</p>
+				</div>
+
+				<div class="borba">
+					<div class="slika-levo">
+						<img src="assets/img/borci/gradborac.jpg" alt="Bogdan Grad" />
+					</div>
+					<div class="podaci">
+						<h3>Perolaka kategorija</h3>
+						<p class="pobednik">Bogdan Grad</p>
+						<p class="skor">Skor pre borbe: 15-4</p>
+						<p class="protiv">protiv</p>
+						<p class="porazeni">Dennis Buzukja</p>
+						<p class="skor">Skor pre borbe: 12-6</p>
+						<p class="ishod"><strong>Pobednik: Bogdan Grad</strong><br />Predaja (trougao rukama)<br />Runda 2, vreme 4:33</p>
+					</div>
+					<div class="slika-desno">
+						<img src="assets/img/borci/buzukjaborac.jpg" alt="Dennis Buzukja" />
+					</div>
+					<div class="cleaner"></div>
+					<p class="rezime">Grad je kontrolisao veći deo borbe i pri kraju druge runde zahvatio gušenje. Sudija je prekinuo meč, a Buzukja je tvrdio da nije predao.</p>
+				</div>
+
+				<div class="borba">
+					<div class="slika-levo">
+						<img src="assets/img/borci/rebeckiborac.jpg" alt="Mateusz Rębecki" />
+					</div>
+					<div class="podaci">
+						<h3>Laka kategorija</h3>
+						<p class="pobednik">Mateusz Rębecki</p>
+						<p class="skor">Skor pre borbe: 20-5</p>
+						<p class="protiv">protiv</p>
+						<p class="porazeni">Kyle Prepolec</p>
+						<p class="skor">Skor pre borbe: 18-10</p>
+						<p class="ishod"><strong>Pobednik: Mateusz Rębecki</strong><br />Tehnički nokaut (udarci)<br />Runda 1, vreme 4:41</p>
+					</div>
+					<div class="slika-desno">
+						<img src="assets/img/borci/prepolekborac.jpg" alt="Kyle Prepolec" />
+					</div>
+					<div class="cleaner"></div>
+					<p class="rezime">Rębecki je brzo oborio protivnika, držao kontrolu na parteru i nizao udarce dok sudija nije prekinuo borbu. Tako je prekinuo niz od tri poraza.</p>
+				</div>
+
+				<div class="borba">
+					<div class="slika-levo">
+						<img src="assets/img/borci/milosevicborac.jpg" alt="Nina Milošević" />
+					</div>
+					<div class="podaci">
+						<h3>Bantam kategorija, žene</h3>
+						<p class="pobednik">Nina Milošević</p>
+						<p class="skor">Skor pre borbe: 8-1</p>
+						<p class="protiv">protiv</p>
+						<p class="porazeni">Hailey Cowan</p>
+						<p class="skor">Skor pre borbe: 7-5</p>
+						<p class="ishod"><strong>Pobednik: Nina Milošević</strong><br />Tehnički nokaut (udarac u telo)<br />Runda 1, vreme 3:41</p>
+					</div>
+					<div class="slika-desno">
+						<img src="assets/img/borci/cowanborac.jpg" alt="Hailey Cowan" />
+					</div>
+					<div class="cleaner"></div>
+					<p class="rezime">U debiju u UFC-u Milošević je prvo uzdrmala protivnicu desnicom u telo, a drugim udarcem na isto mesto završila meč.</p>
+				</div>
+
+				<div class="borba">
+					<div class="slika-levo">
+						<img src="assets/img/borci/lekaborac.jpg" alt="Jovan Leka" />
+					</div>
+					<div class="podaci">
+						<h3>Teška kategorija</h3>
+						<p class="pobednik">Jovan Leka</p>
+						<p class="skor">Skor pre borbe: 13-2</p>
+						<p class="protiv">protiv</p>
+						<p class="porazeni">Alexander Poppeck</p>
+						<p class="skor">Skor pre borbe: 21-5, 1 NC</p>
+						<p class="ishod"><strong>Pobednik: Jovan Leka</strong><br />Tehnički nokaut (udarac nogom u jetru)<br />Runda 1, vreme 2:22</p>
+					</div>
+					<div class="slika-desno">
+						<img src="assets/img/borci/popeckborac.jpg" alt="Alexander Poppeck" />
+					</div>
+					<div class="cleaner"></div>
+					<p class="rezime">Leka je strpljivo počeo, a onda levom nogom pogodio telo. Poppeck je pao i borba je prekinuta.</p>
+				</div>
+
+				<div class="borba">
+					<div class="slika-levo">
+						<img src="assets/img/borci/lucianoborac.jpg" alt="Stephanie Luciano" />
+					</div>
+					<div class="podaci">
+						<h3>Slamnata kategorija, žene</h3>
+						<p class="pobednik">Stephanie Luciano</p>
+						<p class="skor">Skor pre borbe: 7-2-1</p>
+						<p class="protiv">protiv</p>
+						<p class="porazeni">Marina Spasić</p>
+						<p class="skor">Skor pre borbe: 7-1</p>
+						<p class="ishod"><strong>Pobednik: Stephanie Luciano</strong><br />Predaja (gušenje s leđa)<br />Runda 1, vreme 3:30</p>
+					</div>
+					<div class="slika-desno">
+						<img src="assets/img/borci/spasicborac.jpg" alt="Marina Spasić" />
+					</div>
+					<div class="cleaner"></div>
+					<p class="rezime">Spasić je krenula napadački, ali je Luciano u pravom trenutku izvela rušenje, uzela leđa i gušenjem je naterala na predaju.</p>
+				</div>
+			</div>
+		</div>
+
+		<div id="footer">
+			<div class="centriranje">
+				<p>UFC Fight Night Beograd &middot; Beogradska arena &middot; 1. avgust 2026.</p>
+				<p>Studentski projekat. Sva orava su zadržana. Sajt ne profitira. Fotografije sa žigom: Per Haljestam / imagn images.</p>
+			</div>
+		</div>
+	</body>
+</html>

@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Galerija - UFC Beograd</title>
+
+		<link href="https://fonts.googleapis.com/css?family=Manrope:400,700" rel="stylesheet" type="text/css" />
+
+		<style type="text/css">
+		*{
+			margin: 0px;
+			padding: 0px;
+		}
+		a{
+			text-decoration: none;
+		}
+		ul{
+			list-style-type: none;
+		}
+		img{
+			border: 0px;
+		}
+		body{
+			font-family: "Manrope", Arial, sans-serif;
+			color: #333333;
+			background: #000000;
+			min-width: 1000px;
+		}
+		.centriranje{
+			width: 1000px;
+			margin: 0px auto;
+		}
+		.cleaner{
+			clear: both;
+		}
+
+		#zaglavlje{
+			background: #000000;
+			border-bottom: 4px solid #d20a0a;
+			padding: 20px 0px;
+		}
+		#pocetna{
+			float: left;
+			width: 80px;
+		}
+		#pocetna a{
+			color: #ffffff;
+			font-size: 36px;
+			line-height: 40px;
+		}
+		#pocetna img {
+            width: 28px;
+            height: 28px;
+            filter: invert(1);
+        }
+		#meni img{
+			width: 28px;
+			height: 28px;
+			vertical-align: middle;
+			filter: invert(1);
+		}
+		#naslov{
+			float: left;
+			width: 840px;
+			text-align: center;
+		}
+		#naslov h1{
+			color: #ffffff;
+			font-size: 26px;
+			line-height: 40px;
+			text-transform: uppercase;
+			letter-spacing: 2px;
+		}
+		#meni{
+			float: right;
+			width: 80px;
+			text-align: right;
+		}
+		#meni li{
+			position: relative;
+		}
+		#meni span{
+			display: block;
+			color: #ffffff;
+			font-size: 32px;
+			line-height: 40px;
+			cursor: pointer;
+		}
+		#meni ul ul{
+			display: none;
+			position: absolute;
+			top: 40px;
+			right: 0px;
+			width: 200px;
+			background: #000000;
+			border: 1px solid #d20a0a;
+			z-index: 10;
+		}
+		#meni li:hover ul{
+			display: block;
+		}
+		#meni ul ul a{
+			display: block;
+			padding: 12px 20px;
+			color: #ffffff;
+			text-align: left;
+		}
+		#meni ul ul a:hover{
+			background: #d20a0a;
+		}
+		#zaglavlje a:hover{
+			color: #ff4444;
+		}
+		#meni ul ul a:hover{
+			color: #ffffff;
+		}
+
+		#footer{
+			background: #000000;
+			border-top: 4px solid #d20a0a;
+			color: #bbbbbb;
+			text-align: center;
+			font-size: 14px;
+			padding: 25px 0px;
+		}
+		#footer p{
+			margin: 4px 0px;
+		}
+
+		#galerija{
+			background: #222222;
+			padding: 40px 0px;
+		}
+		.grupa{
+			margin-bottom: 40px;
+		}
+		.grupa h2{
+			color: #ffffff;
+			font-size: 26px;
+			border-left: 6px solid #d20a0a;
+			padding-left: 15px;
+			margin: 0px 11px 15px 11px;
+		}
+		.galerija-slika{
+			float: left;
+			width: 300px;
+			height: 220px;
+			line-height: 220px;
+			text-align: center;
+			background: #000000;
+			border: 3px solid #444444;
+			margin: 0px 0px 20px 0px;
+			margin-left: 11px;
+			margin-right: 11px;
+			display: inline;
+			overflow: hidden;
+			color: #ffffff;
+			font-size: 13px;
+		}
+		.galerija-slika:hover{
+			border-color: #d20a0a;
+		}
+		.galerija-slika img{
+			max-width: 300px;
+			max-height: 220px;
+			vertical-align: middle;
+		}
+		</style>
+	</head>
+	<body>
+		<div id="zaglavlje">
+			<div class="centriranje">
+				<div id="pocetna">
+					<a href="index.html" title="Početna"><img src="assets/img/ikone/home.png" alt="Početna" /></a>
+				</div>
+				<div id="naslov">
+					<h1>Galerija</h1>
+				</div>
+				<div id="meni">
+					<ul>
+						<li><span><img src="assets/img/ikone/menu.png" alt="Meni" /></span>
+							<ul>
+							<li><a href="index.html">Početna</a></li>
+							<li><a href="rezime_borbi.html">Rezime borbi</a></li>
+							<li><a href="galerija.html">Galerija</a></li>
+							<li><a href="autor.html">Autor</a></li>
+							</ul>
+						</li>
+					</ul>
+				</div>
+				<div class="cleaner"></div>
+			</div>
+		</div>
+
+		<div id="galerija">
+			<div class="centriranje">
+
+				<div class="grupa">
+					<h2>Arena i atmosfera</h2>
+					<div class="galerija-slika">
+						<a href="assets/img/galerija/arena.jpg"><img src="assets/img/galerija/arena.jpg" alt="Arena i atmosfera 1" /></a>
+					</div>
+					<div class="galerija-slika">
+						<a href="assets/img/galerija/borba.jpg"><img src="assets/img/galerija/borba.jpg" alt="Arena i atmosfera 2" /></a>
+					</div>
+					<div class="galerija-slika">
+						<a href="assets/img/galerija/unutararene.jpg"><img src="assets/img/galerija/unutararene.jpg" alt="Arena i atmosfera 3" /></a>
+					</div>
+					<div class="cleaner"></div>
+				</div>
+
+				<div class="grupa">
+					<h2>Borbe</h2>
+					<div class="galerija-slika">
+						<a href="assets/img/galerija/medic.jpg"><img src="assets/img/galerija/medic.jpg" alt="Borbe 1" /></a>
+					</div>
+					<div class="galerija-slika">
+						<a href="assets/img/galerija/sterling.jpg"><img src="assets/img/galerija/sterling.jpg" alt="Borbe 2" /></a>
+					</div>
+					<div class="galerija-slika">
+						<a href="assets/img/galerija/rakicoktagon.jpg"><img src="assets/img/galerija/rakicoktagon.jpg" alt="Borbe 3" /></a>
+					</div>
+					<div class="galerija-slika">
+						<a href="assets/img/galerija/cepo.jpg"><img src="assets/img/galerija/cepo.jpg" alt="Borbe 4" /></a>
+					</div>
+					<div class="galerija-slika">
+						<a href="assets/img/galerija/gugnog.jpg"><img src="assets/img/galerija/gugnog.jpg" alt="Borbe 5" /></a>
+					</div>
+					<div class="galerija-slika">
+						<a href="assets/img/galerija/musayev.jpg"><img src="assets/img/galerija/musayev.jpg" alt="Borbe 6" /></a>
+					</div>
+					<div class="galerija-slika">
+						<a href="assets/img/galerija/vologdin.jpg"><img src="assets/img/galerija/vologdin.jpg" alt="Borbe 7" /></a>
+					</div>
+					<div class="galerija-slika">
+						<a href="assets/img/galerija/grad.jpg"><img src="assets/img/galerija/grad.jpg" alt="Borbe 8" /></a>
+					</div>
+					<div class="galerija-slika">
+						<a href="assets/img/galerija/prepolec.jpg"><img src="assets/img/galerija/prepolec.jpg" alt="Borbe 9" /></a>
+					</div>
+					<div class="galerija-slika">
+						<a href="assets/img/galerija/milosevic.jpg"><img src="assets/img/galerija/milosevic.jpg" alt="Borbe 10" /></a>
+					</div>
+					<div class="galerija-slika">
+						<a href="assets/img/galerija/luciana.jpg"><img src="assets/img/galerija/luciana.jpg" alt="Borbe 11" /></a>
+					</div>
+					<div class="cleaner"></div>
+				</div>
+
+				<div class="grupa">
+					<h2>Proslave</h2>
+					<div class="galerija-slika">
+						<a href="assets/img/galerija/medicoktagon.jpg"><img src="assets/img/galerija/medicoktagon.jpg" alt="Proslave 1" /></a>
+					</div>
+					<div class="galerija-slika">
+						<a href="assets/img/galerija/milosevicoktagon.jpg"><img src="assets/img/galerija/milosevicoktagon.jpg" alt="Proslave 2" /></a>
+					</div>
+					<div class="galerija-slika">
+						<a href="assets/img/galerija/lekaoktagon.jpg"><img src="assets/img/galerija/lekaoktagon.jpg" alt="Proslave 3" /></a>
+					</div>
+					<div class="galerija-slika">
+						<a href="assets/img/galerija/valentinoktagon.jpg"><img src="assets/img/galerija/valentinoktagon.jpg" alt="Proslave 4" /></a>
+					</div>
+					<div class="galerija-slika">
+						<a href="assets/img/galerija/rombetsky.jpg"><img src="assets/img/galerija/rombetsky.jpg" alt="Proslave 5" /></a>
+					</div>
+					<div class="cleaner"></div>
+				</div>
+			</div>
+		</div>
+
+		<div id="podnozje">
+			<div class="centriranje">
+				<p>UFC Fight Night Beograd &middot; Beogradska arena &middot; 1. avgust 2026.</p>
+				<p>Studentski projekat. Sva orava su zadržana. Sajt ne profitira. Fotografije sa žigom: Per Haljestam / imagn images.</p>
+			</div>
+		</div>
+		<!-- kraj Podnozje -->
+	</body>
+</html>

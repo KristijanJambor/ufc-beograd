@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>UFC Fight Night Beograd</title>
+
+		<link href="https://fonts.googleapis.com/css?family=Manrope:400,700" rel="stylesheet" type="text/css" />
+
+		<style type="text/css">
+		*{
+			margin: 0px;
+			padding: 0px;
+		}
+		a{
+			text-decoration: none;
+		}
+		ul{
+			list-style-type: none;
+		}
+		img{
+			border: 0px;
+		}
+		body{
+			font-family: "Manrope", Arial, sans-serif;
+			color: #333333;
+			background: #000000;
+			min-width: 1000px;
+		}
+		.centriranje{
+			width: 1000px;
+			margin: 0px auto;
+		}
+		.cleaner{
+			clear: both;
+		}
+
+		#zaglavlje{
+			background: #000000;
+			border-bottom: 4px solid #d20a0a;
+			padding: 20px 0px;
+		}
+		#pocetna{
+			float: left;
+			width: 80px;
+		}
+		#pocetna a{
+			color: #ffffff;
+			font-size: 36px;
+			line-height: 40px;
+		}
+		#pocetna img {
+            width: 28px;
+            height: 28px;
+            filter: invert(1);
+        }
+		#meni img{
+			width: 28px;
+			height: 28px;
+			vertical-align: middle;
+			filter: invert(1);
+		}
+		#naslov{
+			float: left;
+			width: 840px;
+			text-align: center;
+		}
+		#naslov h1{
+			color: #ffffff;
+			font-size: 26px;
+			line-height: 40px;
+			text-transform: uppercase;
+			letter-spacing: 2px;
+		}
+		#meni{
+			float: right;
+			width: 80px;
+			text-align: right;
+		}
+		#meni li{
+			position: relative;
+		}
+		#meni span{
+			display: block;
+			color: #ffffff;
+			font-size: 32px;
+			line-height: 40px;
+			cursor: pointer;
+		}
+		#meni ul ul{
+			display: none;
+			position: absolute;
+			top: 40px;
+			right: 0px;
+			width: 200px;
+			background: #000000;
+			border: 1px solid #d20a0a;
+			z-index: 10;
+		}
+		#meni li:hover ul{
+			display: block;
+		}
+		#meni ul ul a{
+			display: block;
+			padding: 12px 20px;
+			color: #ffffff;
+			text-align: left;
+		}
+		#meni ul ul a:hover{
+			background: #d20a0a;
+		}
+		#zaglavlje a:hover{
+			color: #ff4444;
+		}
+		#meni ul ul a:hover{
+			color: #ffffff;
+		}
+
+		#footer{
+			background: #000000;
+			border-top: 4px solid #d20a0a;
+			color: #bbbbbb;
+			text-align: center;
+			font-size: 14px;
+			padding: 25px 0px;
+		}
+		#footer p{
+			margin: 4px 0px;
+		}
+
+		#pozadina{
+			background: #05053a url("assets/img/galerija/unutararene.jpg") no-repeat center center;
+			padding: 40px 0px;
+		}
+		#glavni-blok{
+			width: 640px;
+			margin: 0px auto;
+			background: #ffffff;
+			border-top: 5px solid #d20a0a;
+			padding: 20px 0px;
+		}
+		#glavna-slika{
+			width: 600px;
+			margin: 0px auto 20px auto;
+		}
+		#glavna-slika img{
+			display: block;
+			width: 600px;
+		}
+		#glavni-tekst{
+			width: 600px;
+			margin: 0px auto;
+		}
+		#glavni-tekst h2{
+			text-align: center;
+			font-size: 28px;
+			margin-bottom: 15px;
+		}
+		#glavni-tekst p{
+			line-height: 26px;
+			margin-bottom: 15px;
+		}
+		.dugme-red{
+			text-align: center;
+			padding: 25px 0px;
+		}
+		.dugme-red a{
+			display: inline-block;
+			padding: 14px 35px;
+			background: #d20a0a;
+			color: #ffffff;
+			font-weight: bold;
+			text-transform: uppercase;
+			letter-spacing: 2px;
+		}
+		.dugme-red a:hover{
+			background: #000000;
+		}
+		#tri-slike{
+			padding-top: 10px;
+		}
+		.mala-slika{
+			float: left;
+			width: 300px;
+			height: 200px;
+			line-height: 200px;
+			text-align: center;
+			background: #000000;
+			border: 3px solid #ffffff;
+		}
+		.sredina{
+			margin-left: 41px;
+			margin-right: 41px;
+		}
+		.mala-slika img{
+			max-width: 300px;
+			max-height: 200px;
+			vertical-align: middle;
+		}
+		</style>
+	</head>
+	<body>
+		<div id="zaglavlje">
+			<div class="centriranje">
+				<div id="pocetna">
+					<a href="index.html" title="Početna"><img src="assets/img/ikone/home.png" alt="Početna" /></a>
+				</div>
+				<div id="naslov">
+					<h1>UFC Fight Night Beograd</h1>
+				</div>
+				<div id="meni">
+					<ul>
+						<li><span><img src="assets/img/ikone/menu.png" alt="Meni" /></span>
+							<ul>
+							<li><a href="index.html">Početna</a></li>
+							<li><a href="rezime_borbi.html">Rezime borbi</a></li>
+							<li><a href="galerija.html">Galerija</a></li>
+							<li><a href="autor.html">Autor</a></li>
+							</ul>
+						</li>
+					</ul>
+				</div>
+				<div class="cleaner"></div>
+			</div>
+		</div>
+
+		<div id="pozadina">
+			<div class="centriranje">
+				<div id="glavni-blok">
+					<div id="glavna-slika">
+						<img src="assets/img/galerija/arena.jpg" alt="Beogradska arena pred UFC event" />
+					</div>
+					<div id="glavni-tekst">
+						<h2>UFC prvi put u Srbiji</h2>
+						<p>UFC je 1. avgusta 2026. godine prvi put održao priredbu u Srbiji. U Beogradskoj areni okupilo se 18.623 gledalaca, a prihod od ulaznica od 2.490.023 dolara postao je novi rekord arene.</p>
+						<p>U glavnoj borbi večeri Uroš Medić savladao je Daniela Rodrigueza tehničkim nokautom posle samo 30 sekundi. Od 14 borbi čak 12 je završeno pre kraja, od toga 10 u prvoj rundi, što je novi rekord UFC-a.</p>
+						<p>Bonus za nastup večeri od po 100.000 dolara dobili su Uroš Medić, Navajo Stirling, Gilbert Urbina i Nina Milošević.</p>
+					</div>
+				</div>
+
+				<div class="dugme-red">
+					<a href="rezime_borbi.html">Rezime borbi</a>
+				</div>
+
+				<div id="tri-slike">
+					<div class="mala-slika">
+						<img src="assets/img/galerija/medicoktagon.jpg" alt="Slavlje u oktagonu" />
+					</div>
+					<div class="mala-slika sredina">
+						<img src="assets/img/galerija/milosevicoktagon.jpg" alt="Slavlje sa zastavom Srbije" />
+					</div>
+					<div class="mala-slika">
+						<img src="assets/img/galerija/gugnog.jpg" alt="Trenutak iz borbe" />
+					</div>
+					<div class="cleaner"></div>
+				</div>
+
+				<div class="dugme-red">
+					<a href="galerija.html">Galerija</a>
+				</div>
+			</div>
+		</div>
+
+		<div id="footer">
+			<div class="centriranje">
+				<p>UFC Fight Night Beograd &middot; Beogradska arena &middot; 1. avgust 2026.</p>
+				<p>Studentski projekat. Sva orava su zadržana. Sajt ne profitira. Fotografije sa žigom: Per Haljestam / imagn images.</p>
+			</div>
+		</div>
+	</body>
+</html>

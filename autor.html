@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Autor - UFC Beograd</title>
+
+		<link href="https://fonts.googleapis.com/css?family=Manrope:400,700" rel="stylesheet" type="text/css" />
+
+		<style type="text/css">
+		*{
+			margin: 0px;
+			padding: 0px;
+		}
+		a{
+			text-decoration: none;
+		}
+		ul{
+			list-style-type: none;
+		}
+		img{
+			border: 0px;
+		}
+		body{
+			font-family: "Manrope", Arial, sans-serif;
+			color: #333333;
+			background: #000000;
+			min-width: 1000px;
+		}
+		.centriranje{
+			width: 1000px;
+			margin: 0px auto;
+		}
+		.cleaner{
+			clear: both;
+		}
+
+		#zaglavlje{
+			background: #000000;
+			border-bottom: 4px solid #d20a0a;
+			padding: 20px 0px;
+		}
+		#pocetna{
+			float: left;
+			width: 80px;
+		}
+		#pocetna a{
+			color: #ffffff;
+			font-size: 36px;
+			line-height: 40px;
+		}
+		#pocetna img {
+            width: 28px;
+            height: 28px;
+            filter: invert(1);
+        }
+		#meni img{
+			width: 28px;
+			height: 28px;
+			vertical-align: middle;
+			filter: invert(1);
+		}
+		#naslov{
+			float: left;
+			width: 840px;
+			text-align: center;
+		}
+		#naslov h1{
+			color: #ffffff;
+			font-size: 26px;
+			line-height: 40px;
+			text-transform: uppercase;
+			letter-spacing: 2px;
+		}
+		#meni{
+			float: right;
+			width: 80px;
+			text-align: right;
+		}
+		#meni li{
+			position: relative;
+		}
+		#meni span{
+			display: block;
+			color: #ffffff;
+			font-size: 32px;
+			line-height: 40px;
+			cursor: pointer;
+		}
+		#meni ul ul{
+			display: none;
+			position: absolute;
+			top: 40px;
+			right: 0px;
+			width: 200px;
+			background: #000000;
+			border: 1px solid #d20a0a;
+			z-index: 10;
+		}
+		#meni li:hover ul{
+			display: block;
+		}
+		#meni ul ul a{
+			display: block;
+			padding: 12px 20px;
+			color: #ffffff;
+			text-align: left;
+		}
+		#meni ul ul a:hover{
+			background: #d20a0a;
+		}
+		#zaglavlje a:hover{
+			color: #ff4444;
+		}
+		#meni ul ul a:hover{
+			color: #ffffff;
+		}
+
+		#footer{
+			background: #000000;
+			border-top: 4px solid #d20a0a;
+			color: #bbbbbb;
+			text-align: center;
+			font-size: 14px;
+			padding: 25px 0px;
+		}
+		#footer p{
+			margin: 4px 0px;
+		}
+
+		#autor{
+			background: #eeeeee;
+			padding: 60px 0px;
+		}
+		#autor-blok{
+			width: 900px;
+			margin: 0px auto;
+			background: #ffffff;
+			border-top: 5px solid #d20a0a;
+			padding: 30px 0px;
+		}
+		#autor-slika{
+			float: left;
+			width: 320px;
+			margin-left: 30px;
+		}
+		#autor-slika img{
+			display: block;
+			width: 320px;
+		}
+		#autor-tekst{
+			float: right;
+			width: 480px;
+			margin-right: 30px;
+		}
+		#autor-tekst h2{
+			font-size: 30px;
+			border-bottom: 3px solid #d20a0a;
+			padding-bottom: 10px;
+			margin-bottom: 20px;
+		}
+		#autor-tekst p{
+			line-height: 26px;
+			margin-bottom: 15px;
+		}
+		</style>
+	</head>
+	<body>
+		<div id="zaglavlje">
+			<div class="centriranje">
+				<div id="pocetna">
+					<a href="index.html" title="Početna"><img src="assets/img/ikone/home.png" alt="Početna" /></a>
+				</div>
+				<div id="naslov">
+					<h1>O autoru</h1>
+				</div>
+				<div id="meni">
+					<ul>
+						<li><span><img src="assets/img/ikone/menu.png" alt="Meni" /></span>
+							<ul>
+							<li><a href="index.html">Početna</a></li>
+							<li><a href="rezime_borbi.html">Rezime borbi</a></li>
+							<li><a href="galerija.html">Galerija</a></li>
+							<li><a href="autor.html">Autor</a></li>
+							</ul>
+						</li>
+					</ul>
+				</div>
+				<div class="cleaner"></div>
+			</div>
+		</div>
+
+		<div id="autor">
+			<div class="centriranje">
+				<div id="autor-blok">
+					<div id="autor-slika">
+						<img src="assets/img/galerija/kristijan.jpg" alt="Autor sajta" />
+					</div>
+					<div id="autor-tekst">
+						<h2>Kristijan Jambor 60-26</h2>
+						<p>Autor je rođen 9. decembra 2007. godine. Studira u višoj školi ICT.</p>
+						<p>Amaterski se takmiči u klubu MMA Partizan. Autor se takođe bavi glumom. Sajt je napravljen zbog ljubavi prema UFC-u i MMA sportu.</p>
+					</div>
+					<div class="cleaner"></div>
+				</div>
+			</div>
+		</div>
+
+		<div id="footer">
+			<div class="centriranje">
+				<p>UFC Fight Night Beograd &middot; Beogradska arena &middot; 1. avgust 2026.</p>
+				<p>Studentski projekat. Fotografije sa žigom: Per Haljestam / imagn images.</p>
+			</div>
+		</div>
+	</body>
+</html>
